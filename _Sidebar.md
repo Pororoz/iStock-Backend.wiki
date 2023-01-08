@@ -13,7 +13,7 @@
 
 - [공식 회의록](https://vigorous-mailbox-050.notion.site/8119fa35ea064772929ec11346617dff?v=b657a47608fc4896927932ae9ab06072)
 
-- <details>
+<details>
 <summary>비공식 회의록</summary>
 <div markdown="1">
 <ul>
