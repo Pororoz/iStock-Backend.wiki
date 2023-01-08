@@ -10,8 +10,11 @@
 - [API]()
 
 ## Meetings
+
+- [공식 회의록](https://vigorous-mailbox-050.notion.site/8119fa35ea064772929ec11346617dff?v=b657a47608fc4896927932ae9ab06072)
+
 <details>
-<summary>회의록</summary>
+<summary>비공식 회의록</summary>
 <div markdown="1">
 <ul>
  <li><a href="https://github.com/Pororoz/iStock-Backend/wiki/2022-12-28-%ED%9A%8C%EC%9D%98">2022-12-28</a></li>
